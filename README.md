@@ -253,8 +253,8 @@ Averaged over the seven benchmark scenarios, AgriSplat improves the crop-region 
 │   ├── L_00000.png               ← L_L: left sensor of left ZED X
 │   ├── R_00000.png               ← L_R: right sensor of left ZED X
 ├── frame_R/                      ← PNG RGB frames from right ZED X
-│   ├── L_00000.png               ← R_L: right sensor of left ZED X
-│   ├── R_00000.png               ← R_R: right sensor of left ZED X
+│   ├── L_00000.png               ← R_L: left sensor of right ZED X
+│   ├── R_00000.png               ← R_R: right sensor of right ZED X
 ├── lidar/
 │   ├── fov150                    ← LiDAR point clouds cropped to match ZED X stereo FoV (~150°)
 │   │   ├── 00000.ply             ← LiDAR point cloud for frame 0
