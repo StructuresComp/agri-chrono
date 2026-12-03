@@ -58,7 +58,6 @@ Averaged over the seven scenarios, AgriSplat improves the crop-region gradient-e
 | [`metrics_all.py`](./metrics_all.py) | Whole-image and Canola Region metrics, per-scene and summary tables |
 | [`scripts/`](./scripts) | `train_eval.sh` (one scene) and `run_all.sh` (seven scenarios) |
 | [`tests/`](./tests) | Unit tests of the added modules |
-| [`MANIFEST/`](./MANIFEST) | Change log and checksums of the files modified from Octree-GS |
 
 ---
 
