@@ -302,10 +302,13 @@ This work was supported in part by the U.S. Department of Agriculture (Grant No.
 
 ## **📜 Citation**  
 ```tex
-@article{jeong2025agrichrono,
-  title={AgriChrono: A Longitudinal Dataset and Benchmark for Novel-View Synthesis of Field-Grown Crops},
-  author={Jeong, Jaehwan and Vu, Tuan-Anh and Jony, Mohammad and Ahmad, Shahab and Rahman, Md. Mukhlesur and Kim, Sangpil and Jawed, M. Khalid},
-  journal={arXiv preprint arXiv:2508.18694},
-  year={2025},
+@misc{jeong2026agrichronolongitudinaldatasetbenchmark,
+      title={AgriChrono: A Longitudinal Dataset and Benchmark for Novel-View Synthesis of Field-Grown Crops},
+      author={Jaehwan Jeong and Tuan-Anh Vu and Mohammad Jony and Shahab Ahmad and Md. Mukhlesur Rahman and Sangpil Kim and Byung-Jun Lee and M. Khalid Jawed},
+      year={2026},
+      eprint={2508.18694},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2508.18694},
 }
 ```
